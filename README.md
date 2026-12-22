@@ -24,15 +24,20 @@ npm link
 
 ## Использование
 
-Запустите `brain-even`, чтобы проверить чётность случайного числа. Отвечайте `yes` или `no`.
+После установки выберите игру в терминале.
 
 ```bash
 brain-even
+brain-calc
 ```
+
+- `brain-even` — проверка чётности числа, ответы `yes` или `no`.
+- `brain-calc` — вычисление арифметического выражения.
 
 ## Демонстрации
 
 - Проверка на чётность — [asciinema](https://asciinema.org/a/9vbcfco9t2zeRtJI) · [запись терминала](demos/brain-even.cast)
+- Калькулятор — [asciinema](https://asciinema.org/a/WmTdr5KqTLiK6EsA) · [запись терминала](demos/brain-calc.cast)
 
 Сохранённые записи можно воспроизвести командой `asciinema play demos/brain-even.cast`.
 
