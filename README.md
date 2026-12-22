@@ -2,7 +2,7 @@
 
 [![hexlet-check](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44/actions)
 
-Brain Games — набор математических игр для терминала. В каждой игре нужно правильно ответить на три вопроса подряд. При ошибке игра показывает правильный ответ и завершается.
+Brain Games — набор из пяти математических игр для терминала. В каждой игре нужно правильно ответить на три вопроса подряд. При ошибке игра показывает правильный ответ и завершается.
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/fullstack-javascript
 
@@ -31,12 +31,16 @@ brain-even
 brain-calc
 brain-gcd
 brain-progression
+brain-prime
 ```
 
 - `brain-even` — проверка чётности числа, ответы `yes` или `no`.
 - `brain-calc` — вычисление арифметического выражения.
 - `brain-gcd` — поиск наибольшего общего делителя двух чисел.
 - `brain-progression` — поиск пропущенного числа в арифметической прогрессии.
+- `brain-prime` — проверка числа на простоту, ответы `yes` или `no`.
+
+Для проверки оформления и качества кода используйте `make lint`.
 
 ## Демонстрации
 
@@ -44,8 +48,9 @@ brain-progression
 - Калькулятор — [asciinema](https://asciinema.org/a/WmTdr5KqTLiK6EsA) · [запись терминала](demos/brain-calc.cast)
 - Наибольший общий делитель — [asciinema](https://asciinema.org/a/1Cbw7r3cH8MHUJDm) · [запись терминала](demos/brain-gcd.cast)
 - Арифметическая прогрессия — [asciinema](https://asciinema.org/a/5umHasMOf4T8f0Ed) · [запись терминала](demos/brain-progression.cast)
+- Проверка простого числа — [asciinema](https://asciinema.org/a/XoFLAsxUSsCMh23G) · [запись терминала](demos/brain-prime.cast)
 
-Сохранённые записи можно воспроизвести командой `asciinema play demos/brain-even.cast`.
+Ссылки на asciinema доступны в течение семи дней. Записи в репозитории можно воспроизвести и позже, например командой `asciinema play demos/brain-even.cast`.
 
 ---
 
