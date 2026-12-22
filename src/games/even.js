@@ -1,34 +1,17 @@
-import readlineSync from "readline-sync";
-import greet from "../cli.js";
+import runGame from "../index.js";
+import getRandomInt from "../random.js";
 
 const maxNumber = 100;
-const roundCount = 3;
+const description = 'Answer "yes" if the number is even, otherwise answer "no".';
 
 const isEven = (number) => number % 2 === 0;
 
 function getRound() {
-  const number = Math.floor(Math.random() * maxNumber) + 1;
+  const number = getRandomInt(1, maxNumber);
   const correctAnswer = isEven(number) ? "yes" : "no";
   return [number, correctAnswer];
 }
 
 export default function playEven() {
-  const name = greet();
-  console.log('Answer "yes" if the number is even, otherwise answer "no".');
-
-  for (let round = 0; round < roundCount; round += 1) {
-    const [question, correctAnswer] = getRound();
-    console.log(`Question: ${question}`);
-    const answer = readlineSync.question("Your answer: ", { keepWhitespace: true });
-
-    if (answer !== correctAnswer) {
-      console.log(`'${answer}' is the wrong answer ;(. The correct answer was '${correctAnswer}'.`);
-      console.log(`Let's try again, ${name}!`);
-      return;
-    }
-
-    console.log("Correct!");
-  }
-
-  console.log(`Congratulations, ${name}!`);
+  runGame(description, getRound);
 }
