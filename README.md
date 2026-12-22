@@ -13,7 +13,7 @@ Brain Games — набор из пяти математических игр д�
 
 ## Установка
 
-Для запуска нужны Node.js и npm.
+Для установки и проверки проекта нужны Node.js версии 20.19 или новее в ветке 20.x, либо 22.12 и новее, а также npm и Make.
 
 ```bash
 git clone https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44.git
@@ -57,7 +57,7 @@ brain-prime
 <details>
 <summary>Автоматические тесты Хекслета</summary>
 
-Тесты запускаются на каждый коммит. За запуск отвечает файл `.github/workflows/hexlet-check.yml` — не удаляйте и не переименовывайте ни его, ни репозиторий.
+После отправки проекта на проверку тесты запускаются при каждом коммите. За запуск отвечает файл `.github/workflows/hexlet-check.yml`.
 
 </details>
 
