@@ -2,7 +2,7 @@
 
 [![hexlet-check](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44/actions)
 
-Погрузитесь в непростую экосистему JavaScript, научитесь настраивать рабочее окружение. Подружитесь с линтером (анализатором качества кода) и менеджером зависимостей npm. Поймёте, чем git отличается от GitHub, поработаете с внешними репозиториями. Получите опыт построения архитектуры полноценного приложения и написания чистого кода.
+Brain Games — набор математических игр для терминала. В каждой игре нужно правильно ответить на три вопроса подряд. При ошибке игра показывает правильный ответ и завершается.
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/fullstack-javascript
 
@@ -13,16 +13,28 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+Для запуска нужны Node.js и npm.
 
 ```bash
 git clone https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44.git
 cd fullstack-javascript-project-44
+make install
+npm link
 ```
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Запустите `brain-even`, чтобы проверить чётность случайного числа. Отвечайте `yes` или `no`.
+
+```bash
+brain-even
+```
+
+## Демонстрации
+
+- Проверка на чётность — [asciinema](https://asciinema.org/a/9vbcfco9t2zeRtJI) · [запись терминала](demos/brain-even.cast)
+
+Сохранённые записи можно воспроизвести командой `asciinema play demos/brain-even.cast`.
 
 ---
 
