@@ -1,4 +1,4 @@
-.PHONY: install brain-games publish
+.PHONY: install brain-games publish lint lint-fix
 
 install:
 	npm ci
@@ -8,3 +8,9 @@ brain-games:
 
 publish:
 	npm publish --dry-run
+
+lint:
+	npx oxlint && npx oxfmt --check
+
+lint-fix:
+	npx oxfmt && npx oxlint --fix
