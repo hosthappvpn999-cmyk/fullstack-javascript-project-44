@@ -29,15 +29,18 @@ npm link
 ```bash
 brain-even
 brain-calc
+brain-gcd
 ```
 
 - `brain-even` — проверка чётности числа, ответы `yes` или `no`.
 - `brain-calc` — вычисление арифметического выражения.
+- `brain-gcd` — поиск наибольшего общего делителя двух чисел.
 
 ## Демонстрации
 
 - Проверка на чётность — [asciinema](https://asciinema.org/a/9vbcfco9t2zeRtJI) · [запись терминала](demos/brain-even.cast)
 - Калькулятор — [asciinema](https://asciinema.org/a/WmTdr5KqTLiK6EsA) · [запись терминала](demos/brain-calc.cast)
+- Наибольший общий делитель — [asciinema](https://asciinema.org/a/1Cbw7r3cH8MHUJDm) · [запись терминала](demos/brain-gcd.cast)
 
 Сохранённые записи можно воспроизвести командой `asciinema play demos/brain-even.cast`.
 
