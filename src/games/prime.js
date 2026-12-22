@@ -1,5 +1,4 @@
-import runGame from "../index.js";
-import getRandomInt from "../random.js";
+import runGame, { getRandomInt } from "../index.js";
 
 const description = 'Answer "yes" if given number is prime. Otherwise answer "no".';
 const maxNumber = 100;

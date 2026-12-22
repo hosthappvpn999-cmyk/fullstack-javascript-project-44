@@ -1,5 +1,4 @@
-import runGame from "../index.js";
-import getRandomInt from "../random.js";
+import runGame, { getRandomInt } from "../index.js";
 
 const maxNumber = 100;
 const description = 'Answer "yes" if the number is even, otherwise answer "no".';

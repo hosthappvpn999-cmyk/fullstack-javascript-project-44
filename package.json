@@ -2,13 +2,10 @@
   "name": "@hexlet/code",
   "version": "1.0.0",
   "description": "Five command-line math games",
-  "scripts": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hosthappvpn999-cmyk/fullstack-javascript-project-44.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {

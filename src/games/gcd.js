@@ -1,5 +1,4 @@
-import runGame from "../index.js";
-import getRandomInt from "../random.js";
+import runGame, { getRandomInt } from "../index.js";
 
 const description = "Find the greatest common divisor of given numbers.";
 const maxNumber = 100;

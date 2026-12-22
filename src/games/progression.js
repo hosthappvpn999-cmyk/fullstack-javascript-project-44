@@ -1,5 +1,4 @@
-import runGame from "../index.js";
-import getRandomInt from "../random.js";
+import runGame, { getRandomInt } from "../index.js";
 
 const description = "What number is missing in the progression?";
 const minLength = 5;

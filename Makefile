@@ -1,5 +1,3 @@
-.PHONY: install brain-games publish lint lint-fix
-
 install:
 	npm ci
 
